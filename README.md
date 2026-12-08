@@ -73,6 +73,12 @@ Compare the generated image with the original reference image. Correct differenc
 
 ### Conclusion – Image 1
 
+
+<img width="387" height="516" alt="image" src="https://github.com/user-attachments/assets/e701944d-5d78-4e04-8268-dbdfbd410777" />
+
+<img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/0255c4b8-596a-47b8-9705-12f4ad89168a" />
+
+
 The generated image successfully reproduces the three water bottles, their colors, arrangement, and outdoor environment. Detailed prompt refinement improves the similarity between the original and generated images. Minor differences remain in bottle geometry, printed text, and background details.
 
 ---
@@ -115,6 +121,12 @@ Compare the generated image with the original reference image. Correct differenc
 | Texture and style | Glossy paint and realistic automotive appearance. | Generated surfaces look slightly smoother. |
 
 ### Conclusion – Image 2
+
+
+<img width="2047" height="1356" alt="image" src="https://github.com/user-attachments/assets/1655edb4-2a5b-4b26-8d20-c315b40c9d30" />
+
+<img width="1540" height="1021" alt="image" src="https://github.com/user-attachments/assets/ab6c551f-ea87-460f-b21c-f652c063fbee" />
+
 
 The generated image successfully reproduces the main racing cars, their colors, positions, and nighttime atmosphere. Prompt refinement improves the overall composition and lighting similarity. Some differences remain in vehicle details, sponsor lettering, and background textures.
 
